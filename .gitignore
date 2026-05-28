@@ -1,0 +1,21 @@
+# Local backup files created by the skill manager
+*.bak
+*.bak.*
+.backup/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+
+# Python / Node leftovers (in case future skills include tooling)
+__pycache__/
+*.py[cod]
+node_modules/
